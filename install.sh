@@ -308,7 +308,8 @@ STATS=$(echo "$STATS" | jq '{
     total: .queries.total,
     blocked: .queries.blocked,
     cached: .queries.cached,
-    percent_blocked: .queries.percent_blocked
+    percent_blocked: .queries.percent_blocked,
+    frequency: .queries.frequency
   },
   gravity: {
     domains_being_blocked: .gravity.domains_being_blocked
